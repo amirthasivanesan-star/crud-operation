@@ -1,0 +1,17 @@
+{
+    "students":[
+        {
+            "id":1,
+            "name":"amirtha",
+            "course":"javascript"
+
+        },
+        {
+            "id":2,
+            "name":"amir",
+            "course":"python"
+
+        }
+
+    ]
+}
