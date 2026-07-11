@@ -1,17 +1,14 @@
 {
-    "students":[
-        {
-            "id":1,
-            "name":"amirtha",
-            "course":"javascript"
-
-        },
-        {
-            "id":2,
-            "name":"amir",
-            "course":"python"
-
-        }
-
-    ]
+  "students": [
+    {
+      "id": 2,
+      "name": "amir",
+      "dep": "pythonvvvfvsf"
+    },
+    {
+      "name": "arthi",
+      "dep": "java",
+      "id": 3
+    }
+  ]
 }
