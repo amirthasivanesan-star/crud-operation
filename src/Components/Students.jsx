@@ -4,7 +4,7 @@ function Students(){
     const[student,setStudent]=useState([]);
     const[id,SetId]=useState("");
     const[name,setName]=useState("");
-    const[course,setCourse]=useState("");
+    const[dep,setDep]=useState("");
     useEffect(()=>{
         getStudents();
     },[]);
@@ -20,14 +20,13 @@ function getStudents(){
   axios.post("http://localhost:3000/students", {
     id: id,
     name: name,
-    course: course,
+    dep: dep,
   })
   .then(() => {
     getStudents();
     setId("");
     setName("");
-    setCourse("");
-  })
+    setDep("");
   .catch(() => {
     console.log("Error adding student");
   });
@@ -36,13 +35,13 @@ function getStudents(){
   axios.put(`http://localhost:3000/students/${id}`, {
     id: id,
     name: name,
-    course: course,
+    dep: dep,
   })
   .then(() => {
     getStudents();
     setId("");
     setName("");
-    setCourse("");
+    setDep("");
   })
   .catch(() => {
     console.log("Error updating student");
@@ -53,7 +52,7 @@ function getStudents(){
     .then((response) => {
       setId(data.id);
       setName(data.name);
-      setCourse(data.course);
+      setDep(data.dep);
     })
     .catch(() => {
       console.log("Error fetching student");
@@ -76,8 +75,8 @@ return(
         <input type="text" placeholder="Enter name" value={name} onChange={(e)=>{setName(e.target.value);
         }}/>
         <br /> <br />
-        <input type="text" placeholder="Enter course" value={course} onChange={(e)=>{
-            setCourse(e.target.value);
+        <input type="text" placeholder="Enter course" value={dep} onChange={(e)=>{
+            setDep(e.target.value);
         }}/>
         <br /> <br />
         
@@ -85,14 +84,14 @@ return(
         <tr>
             <th>Id</th>
             <th>Name</th>
-            <th>Course</th>
+            <th>Dep</th>
             </tr>
                 <tbody>
                     {student.map((item)=>(
                         <tr key={item.id}>
                          <td>{item.id}</td>
                          <td>{item.name}</td>
-                         <td>{item.course}</td>
+                         <td>{item.dep}</td>
                          <td>
                             <button onClick={()=>editStudents(students)}>Edit</button>
                          </td>
