@@ -1,14 +1,10 @@
 {
   "students": [
     {
-      "id": 2,
-      "name": "amir",
-      "dep": "pythonvvvfvsf"
-    },
-    {
-      "name": "arthi",
-      "dep": "java",
-      "id": 3
+      "ID": 3,
+      "NAME": "dcf",
+      "ROLE": "fdedfgdv"
     }
   ]
+    
 }

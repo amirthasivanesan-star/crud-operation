@@ -1,5 +1,5 @@
 {
-  "name": "crud-opr",
+  "name": "react-dbpractice",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,8 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview",
-    "server": "json-server --watch db.json --port 3000"
+    "preview": "vite preview"
   },
   "dependencies": {
     "axios": "^1.18.1",
